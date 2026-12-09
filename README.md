@@ -1,5 +1,3 @@
-# Olist-Ecommerce-Data-Analysis
-
 # Olist E-Commerce Sales and Delivery Analysis
 
 ## Project Overview
